@@ -2,7 +2,7 @@ import pickle
 import Orange
 import streamlit as st
 
-MODEL_PATH = "/Users/abhraghoshcmc/Documents/kNN.pkcls"
+MODEL_PATH = "kNN.pkcls"
 
 @st.cache_resource
 def load_model():
